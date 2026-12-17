@@ -19,10 +19,11 @@
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-
 ## Menu of Qualityze Application
 
 The menu bar helps to navigate
+
+[Toy Tiger of Tippu Sultan](https://github.com/vipurush/Technical-Writing-Samples/blob/main/Tiger.jpg)
 
 ### Heading 3
 
