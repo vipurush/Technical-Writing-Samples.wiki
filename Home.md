@@ -1,6 +1,12 @@
-# Heading 1
+# Table of Contents
 
-Enter content under Heading 1
+1. [Sign in to Qualityze](#Sign-in-to-Qualityze)
+2. [Menu of Qualityze Application](#Menu-of-Qualityze-Application)
+
+
+# Sign in to Qualityze
+
+1. Access the URL from any of the supported browsers.
 
 | col1 | col2 | col3 |
 --- | --- | ---
@@ -14,9 +20,9 @@ Enter content under Heading 1
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
-## Heading 2
+## Menu of Qualityze Application
 
-Enter content under Heading 2
+The menu bar helps to navigate
 
 ### Heading 3
 
