@@ -20,6 +20,8 @@ Enter content under Heading 2
 
 ### Heading 3
 
-Enter content under Heading 2
+Enter content under Heading 3
 
 Welcome to the Technical-Writing-Samples wiki!
+
+[Contact Me](mailto: athish_vinod01@yahoo.co.in)
