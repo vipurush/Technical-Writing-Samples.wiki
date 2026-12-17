@@ -23,7 +23,7 @@
 
 The menu bar helps to navigate
 
-[Toy Tiger of Tippu Sultan](https://github.com/vipurush/Technical-Writing-Samples/blob/main/Tiger.jpg)
+<a href="Toy Tiger of Tippu Sultan"><img src="https://github.com/vipurush/Technical-Writing-Samples/blob/main/Tiger.jpg" width="400" ></a>
 
 ### Heading 3
 
